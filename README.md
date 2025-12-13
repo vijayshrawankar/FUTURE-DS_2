@@ -29,3 +29,8 @@ Audience segmentation by Age and Gender
 
 
 The final outcome is an interactive Power BI dashboard that visualizes complete campaign performance.
+Proud to complete Task 2 – Social Media Campaign Performance Tracker under the Future Interns program.
+Built an interactive dashboard using real marketing datasets to analyze impressions, conversions, spend trends, audience behaviour, and campaign ROI.
+This task helped me strengthen my skills in data visualization, digital ad analytics, and storytelling using Power BI.
+
+#DataScience #Analytics #PowerBI #SocialMediaAnalytics #FutureIntern
